@@ -4,13 +4,30 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#050505;color:#fff;font-family:Arial}
 a{color:#fff;text-decoration:none}.gold{color:#f5c542}
-header{position:sticky;top:0;z-index:60;background:#000e;border-bottom:1px solid #f5c542;padding:14px 16px}
-.logo{font-size:28px;font-weight:900}.top{display:flex;justify-content:space-between;align-items:center}
-.btn{background:linear-gradient(135deg,#f5c542,#ff6a00);color:#000;border:0;padding:11px 16px;border-radius:99px;font-weight:900;cursor:pointer}
-.btn2{background:#111;color:#fff;border:1px solid #f5c542;padding:11px 16px;border-radius:99px;font-weight:900;cursor:pointer}
+header{position:sticky;top:0;z-index:60;background:#000f;border-bottom:1px solid #f5c542;padding:12px 14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:9px;font-size:23px;font-weight:900;letter-spacing:.5px}
+.mark{width:46px;height:46px;border-radius:50%;position:relative;flex:0 0 46px;
+background:radial-gradient(circle at 35% 30%,#ffe29a,#f5c542 38%,#7b00ff 78%,#1a0033);
+box-shadow:0 0 22px #f5c54288}
+.mark:before{content:"C";position:absolute;left:8px;top:1px;font-size:34px;font-weight:900;color:#000}
+.mark:after{content:"V";position:absolute;right:6px;bottom:0;font-size:27px;font-weight:900;color:#fff;text-shadow:0 2px 8px #000}
+.headbtns{display:flex;gap:7px}
+.btn{background:linear-gradient(135deg,#f5c542,#ff6a00);color:#000;border:0;padding:11px 14px;border-radius:99px;font-weight:900;cursor:pointer}
+.btn2{background:#111;color:#fff;border:1px solid #f5c542;padding:11px 14px;border-radius:99px;font-weight:900;cursor:pointer}
 nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:13px 0 3px;font-weight:900;font-size:14px}
-.hero{padding:54px 22px;background:radial-gradient(circle at 82% 18%,#ff6a0066,transparent 34%),radial-gradient(circle at 15% 90%,#7b00ff55,transparent 38%),linear-gradient(135deg,#2b1600,#000 55%,#2b0057)}
-.hero h1{font-size:clamp(44px,11vw,86px);line-height:.9;margin:12px 0}
+.hero{position:relative;overflow:hidden;padding:54px 22px 64px;
+background:radial-gradient(circle at 85% 15%,#ff2e8866,transparent 34%),radial-gradient(circle at 12% 92%,#7b00ff66,transparent 40%),linear-gradient(135deg,#2b1600,#000 52%,#2b0057)}
+.heroArt{position:absolute;right:-28px;top:18px;width:250px;height:330px;opacity:.95}
+.heroArt .fig{position:absolute;bottom:0;width:105px;height:235px;border-radius:48% 48% 42% 42%/36% 36% 64% 64%;
+background:radial-gradient(circle at 35% 20%,#ffd98a,#9a551d 50%,#160a00 80%);box-shadow:0 0 35px #f5c54255}
+.heroArt .f1{right:92px}.heroArt .f2{right:28px;height:270px;background:radial-gradient(circle at 35% 20%,#fff0c2,#c98a2d 48%,#241005 80%)}
+.heroArt .f3{right:-38px;height:215px;background:radial-gradient(circle at 35% 20%,#ffc2dd,#8a2b5c 50%,#1f0011 82%)}
+.heroArt span{position:absolute;background:#000c;border:1px solid #f5c542;color:#f5c542;padding:6px 9px;border-radius:99px;font-size:11px;font-weight:900}
+.heroArt .s1{right:150px;top:18px}.heroArt .s2{right:62px;top:58px}.heroArt .s3{right:118px;top:104px}
+.drops{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px);background-size:32px 27px;opacity:.32}
+.hero h1{position:relative;z-index:2;font-size:clamp(44px,11vw,86px);line-height:.9;margin:12px 0;text-shadow:0 4px 24px #000}
+.hero p,.hero button{position:relative;z-index:2}
 .tag{color:#f5c542;font-weight:900;font-size:12px;letter-spacing:1px}
 .section{padding:28px 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px}
 .card{background:#101010;border:1px solid #333;border-radius:16px;padding:12px;cursor:pointer;transition:.25s}
@@ -20,7 +37,6 @@ nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:13px 0 3px;fo
 .thumb:before{content:"";position:absolute;width:185px;height:185px;border-radius:50%;right:-48px;top:-58px;background:radial-gradient(circle,#fff,transparent 65%);opacity:.5}
 .figure{position:absolute;right:22px;bottom:-18px;width:92px;height:150px;border-radius:48% 48% 42% 42%/38% 38% 62% 62%;background:radial-gradient(circle at 35% 22%,#ffd98a,#9a551d 48%,#1a0b00 78%);box-shadow:-48px 28px 0 #3a1c05aa}
 .figure.two{box-shadow:-52px 24px 0 #5b3413cc,-104px 42px 0 #241005aa}
-.drops{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px);background-size:32px 27px;opacity:.4}
 .play,.price{position:absolute;z-index:4;left:13px;bottom:13px;background:#f5c542;color:#000;font-weight:900}
 .play{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .price{padding:8px 11px;border-radius:99px}
@@ -35,17 +51,24 @@ nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:13px 0 3px;fo
 .box{border:1px solid #f5c542;border-radius:22px;padding:30px;max-width:520px}
 footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 </style></head><body>
-<div id="gate"><div class="box"><p class="tag">18+ ONLY • RAW EROTIC FICTION</p>
+<div id="gate"><div class="box"><div class="mark" style="margin:auto"></div>
+<p class="tag">18+ ONLY • RAW EROTIC FICTION</p>
 <h1>CARNAL<span class="gold">VERSE</span></h1>
 <p>Videos • Extreme Erotic Magazine • AI Fantasy<br>All characters synthetic adults.</p>
 <button class="btn" onclick="enter()">I AM 18+ ENTER</button></div></div>
-<header><div class="top"><a class="logo" href="#">CARNAL<span class="gold">VERSE</span></a>
-<button class="btn" onclick="go('premium')">GO PREMIUM</button></div>
+<header><div class="top">
+<a class="logo" href="#"><span class="mark"></span><span>CARNAL<span class="gold">VERSE</span></span></a>
+<div class="headbtns"><a class="btn2" href="login.html">LOGIN</a>
+<button class="btn" onclick="go('premium')">PREMIUM</button></div></div>
 <nav><a href="#videos">▶ Videos</a><a href="#magazine">📖 Magazine</a><a href="#categories">Categories</a>
 <a href="#characters">Characters</a><a href="#channels">Channels</a><a href="#photos">Photos</a>
 <a href="#shorts">Shorts</a><a href="#fantasy">💜 AI Fantasy</a><a href="#live">Live AI</a>
-<a href="#community">Community</a><a href="#premium">Premium</a><a href="login.html">Login</a></nav></header>
-<section class="hero"><p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP • RAW MAGAZINE</p>
+<a href="#community">Community</a><a href="#premium">Premium</a></nav></header>
+<section class="hero">
+<div class="heroArt"><div class="drops"></div>
+<span class="s1">WET</span><span class="s2">GROUP</span><span class="s3">MAGAZINE</span>
+<div class="fig f1"></div><div class="fig f2"></div><div class="fig f3"></div></div>
+<p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP • RAW MAGAZINE</p>
 <h1>ENTER THE<br><span class="gold">CARNALVERSE</span></h1>
 <p>Top-site videos plus extreme erotic fictional magazine stories, 3D panel for every stage, read online or download book.</p>
 <button class="btn" onclick="go('videos')">WATCH TRENDING</button>
@@ -62,12 +85,10 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <p><b>Versions:</b> FREE Chapter 1 • READ ONLINE $4.99 • DOWNLOAD BOOK $9.99 • VIP INTERACTIVE $19.99 • CUSTOM STORY $29.99</p>
 <div class="grid" id="magGrid"></div>
 <h3 class="gold">Magazine Shelves</h3>
-<div>
-<span class="pill">Melanin Heat Stories</span><span class="pill">Wet Stories</span>
+<div><span class="pill">Melanin Heat Stories</span><span class="pill">Wet Stories</span>
 <span class="pill">Solo Diary</span><span class="pill">Group Stories</span>
 <span class="pill">Trans Fantasy</span><span class="pill">Close-Up Visual Novel</span>
-<span class="pill">AI Custom Story</span>
-</div></section>
+<span class="pill">AI Custom Story</span></div></section>
 
 <section class="section" id="categories"><h2>Categories</h2>
 <h3 class="gold">Main Acts</h3><div id="catActs"></div>
