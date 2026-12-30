@@ -58,18 +58,15 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <section class="section" id="magazine">
 <p class="tag">CARNALVERSE MAGAZINE • AUTO-GENERATED DAILY</p>
 <h2>📖 Extreme Erotic Stories</h2>
-<p>Raw fictional adult stories, no soft romance filter. Every stage of the storyline matched with a 3D image panel.</p>
+<p>Raw fictional adult stories, no soft romance filter. Every stage matched with a 3D image panel.</p>
 <p><b>Versions:</b> FREE Chapter 1 • READ ONLINE $4.99 • DOWNLOAD BOOK $9.99 • VIP INTERACTIVE $19.99 • CUSTOM STORY $29.99</p>
 <div class="grid" id="magGrid"></div>
 <h3 class="gold">Magazine Shelves</h3>
 <div>
-<span class="pill item" data-tags="melanin magazine">Melanin Heat Stories</span>
-<span class="pill item" data-tags="wet magazine">Wet Stories</span>
-<span class="pill item" data-tags="solo magazine">Solo Diary</span>
-<span class="pill item" data-tags="group magazine">Group Stories</span>
-<span class="pill item" data-tags="trans magazine">Trans Fantasy</span>
-<span class="pill item" data-tags="closeup magazine">Close-Up Visual Novel</span>
-<span class="pill item" data-tags="fantasy magazine">AI Custom Story</span>
+<span class="pill">Melanin Heat Stories</span><span class="pill">Wet Stories</span>
+<span class="pill">Solo Diary</span><span class="pill">Group Stories</span>
+<span class="pill">Trans Fantasy</span><span class="pill">Close-Up Visual Novel</span>
+<span class="pill">AI Custom Story</span>
 </div></section>
 
 <section class="section" id="categories"><h2>Categories</h2>
@@ -125,7 +122,7 @@ if(t.includes('solo'))return 'linear-gradient(135deg,#4a2b00,#c98a2d 55%,#170d00
 return 'linear-gradient(135deg,#2b1600,#f5c542 55%,#1a0b00)';
 }
 function card(x,i){
-var t=x[2],label=x[3]||x[0].split(' ')[0].toUpperCase(),mag=t.includes('magazine');
+var t=x[2],label=x[3],mag=!!x[4];
 return '<div class="card item" data-tags="'+t+'" onclick="locked(\''+x[0]+'\')">'
 +'<div class="thumb" style="background:'+bg(t)+'">'
 +(t.includes('wet')?'<div class="drops"></div>':'')
@@ -185,7 +182,7 @@ render('liveGrid',[
 ['Create Live Character','VIP LIVE AI','fantasy','CREATE']
 ]);
 function pills(id,list){document.getElementById(id).innerHTML=list.map(function(x){
-return '<span class="pill item" data-tags="'+x.toLowerCase()+'" onclick="locked(\''+x+'\')">'+x+'</span>'}).join('')}
+return '<span class="pill" onclick="locked(\''+x+'\')">'+x+'</span>'}).join('')}
 pills('catActs',['Solo','Masturbation','Fingering','Jerking','Couple','Blowjob','Deepthroat','Handjob','Footjob','Titjob','Anal','DP','Creampie Style','Cumshot Style','Facial Style','Threesome','Group','Orgy','Lesbian','Gay','Bisexual','Trans']);
 pills('catPos',['Doggy','Missionary','Cowgirl','Reverse Cowgirl','Standing','Spooning','69','Prone','Lotus','Wheelbarrow','Full Position Library']);
 pills('catPeople',['Big Ass','Big Tits','Small Tits','Thick','Curvy','Slim','Petite','MILF','Mature','BBW','Athletic','Tattoo','Natural','Shaved']);
@@ -198,7 +195,7 @@ var fs=['all','melanin','solo','group','wet','trans','closeup','fantasy','magazi
 filters.innerHTML=fs.map(function(f,i){return '<span class="pill'+(i?'':' on')+'" onclick="setFilter(\''+f+'\',this)">'+f.toUpperCase()+'</span>'}).join('');
 function setFilter(f,el){active=f;filters.querySelectorAll('.pill').forEach(function(p){p.classList.remove('on')});el.classList.add('on');filterCards()}
 function filterCards(){var q=document.getElementById('q').value.toLowerCase();
-document.querySelectorAll('.item').forEach(function(c){
+document.querySelectorAll('.card.item').forEach(function(c){
 c.style.display=((active==='all'||c.dataset.tags.includes(active))&&c.innerText.toLowerCase().includes(q))?'':'none'})}
 </script>
 </body></html>
