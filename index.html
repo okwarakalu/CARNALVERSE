@@ -18,16 +18,16 @@ nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:12px 0 3px;fo
 .panels{position:absolute;right:8px;top:54px;display:flex;gap:7px;transform:rotate(4deg)}
 .panel{width:74px;height:150px;border:1px solid #f5c542;border-radius:13px;position:relative;overflow:hidden}
 .panel b{position:absolute;left:7px;bottom:7px;font-size:11px;z-index:3}
+.panel svg{position:absolute;right:2px;bottom:0;height:138px}
 .p1{background:linear-gradient(160deg,#003b5c,#00a6ff)}.p2{background:linear-gradient(160deg,#3b0057,#a100ff)}.p3{background:linear-gradient(160deg,#57002e,#ff2e88)}
-.sil{position:absolute;right:0;bottom:0;width:66px;height:140px;background:#160a00;clip-path:polygon(42% 0,58% 0,60% 10%,72% 24%,62% 42%,78% 62%,68% 100%,54% 100%,50% 72%,42% 100%,28% 100%,24% 62%,38% 42%,28% 24%,40% 10%)}
 .hero h1{position:relative;z-index:2;font-size:clamp(42px,11vw,82px);line-height:.9;margin:12px 0;text-shadow:0 4px 24px #000}
 .hero p,.hero button{position:relative;z-index:2;max-width:62%}
 .tag{color:#f5c542;font-weight:900;font-size:12px;letter-spacing:1px}
 .section{padding:28px 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px}
 .card{background:#101010;border:1px solid #333;border-radius:16px;padding:12px;cursor:pointer}
 .card h3{margin:8px 2px;font-size:20px}.card p{color:#bbb;line-height:1.45;margin:5px 2px}
-.thumb{height:165px;border-radius:13px;position:relative;overflow:hidden}
-.figure{position:absolute;right:8px;bottom:0;width:86px;height:155px;background:linear-gradient(#ffd98a,#9a551d 55%,#160a00);clip-path:polygon(42% 0,58% 0,60% 10%,74% 25%,62% 43%,80% 63%,69% 100%,55% 100%,50% 72%,43% 100%,28% 100%,22% 63%,38% 43%,26% 25%,40% 10%)}
+.thumb{height:175px;border-radius:13px;position:relative;overflow:hidden}
+.thumb svg{position:absolute;right:6px;bottom:0;height:168px;filter:drop-shadow(0 8px 14px #000a)}
 .drops{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px);background-size:32px 27px;opacity:.35}
 .play,.price{position:absolute;z-index:4;left:13px;bottom:13px;background:#f5c542;color:#000;font-weight:900}
 .play{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
@@ -35,12 +35,14 @@ nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:12px 0 3px;fo
 .dur,.views{position:absolute;z-index:4;background:#000c;padding:5px 8px;border-radius:7px;font-size:12px;font-weight:900}
 .dur{right:10px;bottom:10px}.views{left:12px;top:11px}
 .hd{position:absolute;z-index:4;right:10px;top:10px;background:#f5c542;color:#000;padding:5px 8px;border-radius:7px;font-size:11px;font-weight:900}
-.big{position:absolute;z-index:3;left:13px;top:43px;font-size:31px;font-weight:900;line-height:.95;text-shadow:0 3px 14px #000;max-width:68%}
+.big{position:absolute;z-index:3;left:13px;top:43px;font-size:31px;font-weight:900;line-height:.95;text-shadow:0 3px 14px #000;max-width:62%}
 .pill{display:inline-block;background:#151515;border:1px solid #444;border-radius:99px;padding:9px 13px;margin:4px;cursor:pointer;font-weight:bold}
 .pill.on{border-color:#f5c542;color:#f5c542}
-.search{width:100%;padding:15px;border-radius:99px;border:1px solid #555;background:#111;color:#fff;font-size:16px}
-#gate{position:fixed;inset:0;background:#000;z-index:99;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
-.box{border:1px solid #f5c542;border-radius:22px;padding:30px;max-width:520px}
+.search,.inp{width:100%;padding:15px;border-radius:14px;border:1px solid #555;background:#111;color:#fff;font-size:16px;margin:6px 0}
+.search{border-radius:99px}
+#gate,#auth{position:fixed;inset:0;background:#000;z-index:99;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+#auth{display:none;z-index:210;background:#000e}
+.box{border:1px solid #f5c542;border-radius:22px;padding:28px;max-width:520px;width:100%}
 footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 #player,#reader{position:fixed;inset:0;background:#000;z-index:200;display:none;flex-direction:column}
 #player.open,#reader.open{display:flex}
@@ -54,34 +56,40 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 #pFill{height:100%;width:0;background:linear-gradient(90deg,#f5c542,#ff2e88)}
 .pRow{display:flex;gap:8px;flex-wrap:wrap}.pRow button{flex:1;min-width:105px}
 #rBody{flex:1;overflow:auto;padding:20px;line-height:1.8;font-size:18px}
-.rPanel{height:220px;border:1px solid #f5c542;border-radius:16px;position:relative;overflow:hidden;margin:16px 0}
+.rPanel{height:240px;border:1px solid #f5c542;border-radius:16px;position:relative;overflow:hidden;margin:16px 0}
+.rPanel svg{position:absolute;right:18px;bottom:0;height:232px}
 </style></head><body>
 <div id="gate"><div class="box"><div class="mark" style="margin:auto"></div>
 <p class="tag">18+ ONLY • SYNTHETIC ADULT FICTION</p><h1>CARNAL<span class="gold">VERSE</span></h1>
 <p>3D Videos • Erotic Magazine • AI Fantasy</p>
 <button class="btn" onclick="enter()">I AM 18+ ENTER</button></div></div>
+<div id="auth"><div class="box"><h2 id="authTitle">Login</h2>
+<input class="inp" id="authName" placeholder="Username">
+<input class="inp" id="authPass" type="password" placeholder="Password">
+<button class="btn" style="width:100%" onclick="doAuth()">CONTINUE</button>
+<p><a href="#" onclick="toggleAuth(event)" id="authSwitch">New here? Create account</a></p>
+<button class="btn2" onclick="auth.style.display='none'">CLOSE</button>
+<p style="color:#888;font-size:13px">Device account now. Cloud account Stage 3 backend.</p></div></div>
 <header><div class="top"><a class="logo" href="#"><span class="mark"></span><span>CARNAL<span class="gold">VERSE</span></span></a>
-<div class="headbtns"><a class="btn2" href="login.html">LOGIN</a><button class="btn" onclick="go('premium')">PREMIUM</button></div></div>
+<div class="headbtns"><button class="btn2" id="loginBtn" onclick="authClick()">LOGIN</button>
+<button class="btn" onclick="go('premium')">PREMIUM</button></div></div>
 <nav><a href="#videos">▶ Videos</a><a href="#magazine">📖 Magazine</a><a href="#categories">Categories</a>
 <a href="#characters">Characters</a><a href="#channels">Channels</a><a href="#photos">Photos</a>
 <a href="#shorts">Shorts</a><a href="#fantasy">💜 AI Fantasy</a><a href="#live">Live AI</a>
 <a href="#library">♥ Library</a><a href="#premium">Premium</a></nav></header>
-<section class="hero"><div class="panels">
-<div class="panel p1"><div class="sil"></div><b>WET ZARA</b></div>
-<div class="panel p2"><div class="sil"></div><b>GROUP</b></div>
-<div class="panel p3"><div class="sil"></div><b>MAGAZINE</b></div></div>
+<section class="hero"><div class="panels" id="heroPanels"></div>
 <p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP</p>
 <h1>ENTER THE<br><span class="gold">CARNALVERSE</span></h1>
 <p>Animated 3D humanoids with face, hair, outfits and scenes. Magazine panel every stage.</p>
 <button class="btn" onclick="go('videos')">WATCH 3D</button>
 <button class="btn2" onclick="go('magazine')">READ MAGAZINE</button></section>
 <section class="section"><input class="search" id="q" placeholder="Search wet, solo, group, Zara, magazine..." oninput="filterCards()">
-<div style="margin-top:12px" id="filters"></div></section><section class="section" id="library"><h2>♥ Continue / Favorites</h2><div id="libraryBox"><p style="color:#bbb">Tap ♥ SAVE inside player. Your library appears here.</p></div></section>
+<div style="margin-top:12px" id="filters"></div></section><section class="section" id="library"><h2>♥ Library / Bookshelf</h2><div id="libraryBox"><p style="color:#bbb">Saved items appear here. Tap to reopen.</p></div></section>
 <section class="section" id="videos"><h2>🔥 3D Videos: Trending Now</h2><div class="grid" id="videoGrid"></div></section>
 <section class="section" id="magazine"><p class="tag">CARNALVERSE MAGAZINE</p><h2>📖 Erotic Stories</h2>
 <p><b>FREE</b> Chapter 1 • READ $4.99 • DOWNLOAD $9.99 • VIP $19.99 • CUSTOM $29.99</p>
 <div class="grid" id="magGrid"></div></section>
-<section class="section" id="categories"><h2>Categories</h2><p style="color:#bbb">Tap category: filters videos instantly.</p><div id="cats"></div></section>
+<section class="section" id="categories"><h2>Categories</h2><div id="cats"></div></section>
 <section class="section" id="characters"><h2>Characters</h2><div class="grid" id="charGrid"></div></section>
 <section class="section" id="channels"><h2>Channels</h2><div class="grid" id="channelGrid"></div></section>
 <section class="section" id="photos"><h2>Photos</h2><div class="grid" id="photoGrid"></div></section>
@@ -110,6 +118,35 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 function enter(){localStorage.setItem('cv18','1');gate.style.display='none'}
 if(localStorage.getItem('cv18'))gate.style.display='none';
 function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+let authMode='login';
+function authClick(){let u=localStorage.getItem('cvUser');
+if(u){if(confirm('Logged in as '+u+'\nLogout?')){localStorage.removeItem('cvUser');drawUser()}}
+else auth.style.display='flex'}
+function toggleAuth(e){e.preventDefault();authMode=authMode=='login'?'signup':'login';
+authTitle.textContent=authMode=='login'?'Login':'Create Account';
+authSwitch.textContent=authMode=='login'?'New here? Create account':'Already have account? Login'}
+function doAuth(){let n=authName.value.trim(),p=authPass.value;
+if(n.length<3||p.length<4)return alert('Username 3+ chars, password 4+ chars');
+let users=JSON.parse(localStorage.getItem('cvUsers')||'{}');
+if(authMode=='signup'){if(users[n])return alert('Username taken');users[n]=p;
+localStorage.setItem('cvUsers',JSON.stringify(users))}
+else if(users[n]!==p)return alert('Wrong username or password. New? Create account.');
+localStorage.setItem('cvUser',n);auth.style.display='none';drawUser();alert('Welcome '+n)}
+function drawUser(){let u=localStorage.getItem('cvUser');loginBtn.textContent=u?('👤 '+u.toUpperCase()):'LOGIN'}
+drawUser();
+function woman(skin,outfit,hair){return `<svg viewBox="0 0 120 220">
+<path d="M42 18 Q60 2 78 18 L84 78 Q82 58 74 48 L46 48 Q38 58 36 78 Z" fill="${hair}"/>
+<ellipse cx="60" cy="30" rx="15" ry="19" fill="${skin}"/>
+<path d="M48 48 Q60 55 72 48 L78 66 Q88 78 80 92 Q74 102 76 112 Q88 126 82 142 L74 214 L63 214 L60 150 L54 214 L43 214 L38 142 Q32 126 44 112 Q46 102 40 92 Q32 78 42 66 Z" fill="${skin}"/>
+<path d="M42 68 Q60 80 78 68 L80 88 Q60 98 40 88 Z" fill="${outfit}"/>
+<path d="M43 112 Q60 120 77 112 L82 136 Q60 146 38 136 Z" fill="${outfit}"/>
+<path d="M42 66 Q28 86 32 116 L40 118 Q40 92 48 74 Z M78 66 Q92 86 88 116 L80 118 Q80 92 72 74 Z" fill="${skin}"/>
+<circle cx="54" cy="29" r="2" fill="#111"/><circle cx="66" cy="29" r="2" fill="#111"/>
+<ellipse cx="60" cy="39" rx="5" ry="2.4" fill="#a8324a"/></svg>`}
+const arts=[woman('#8a4b2a','#f5c542','#120800'),woman('#5c3317','#ff2e88','#000'),
+woman('#b07a4a','#00a6ff','#2b1600'),woman('#6b3a1f','#a100ff','#1a0033')];
+heroPanels.innerHTML=[['p1','WET ZARA',0],['p2','GROUP',1],['p3','MAGAZINE',2]]
+.map(x=>`<div class="panel ${x[0]}">${arts[x[2]]}<b>${x[1]}</b></div>`).join('');
 function bg(t){return t.includes('wet')?'linear-gradient(135deg,#003b5c,#00a6ff)':
 t.includes('group')?'linear-gradient(135deg,#3b0057,#a100ff)':
 t.includes('trans')?'linear-gradient(135deg,#57002e,#ff2e88)':
@@ -119,7 +156,7 @@ t.includes('magazine')?'linear-gradient(160deg,#2b1600,#8a4b16,#ff2e88)':
 function card(x,i){let mag=x[2].includes('magazine');
 return `<div class="card item" data-tags="${x[2]}" data-title="${x[0]}" data-meta="${x[1]}">
 <div class="thumb" style="background:${bg(x[2])}">${x[2].includes('wet')?'<div class="drops"></div>':''}
-<div class="figure"></div><span class="views">${mag?'📖 ISSUE '+(i+1):'▶ '+(2.9-i*.3).toFixed(1)+'M'}</span>
+${arts[i%4]}<span class="views">${mag?'📖 ISSUE '+(i+1):'▶ '+(2.9-i*.3).toFixed(1)+'M'}</span>
 <span class="hd">${mag?'3D PANELS':'3D LIVE'}</span><div class="big">${x[3]}</div>
 ${mag?`<span class="price">${x[4]}</span><span class="dur">READ</span>`:`<span class="play">▶</span><span class="dur">${8+i}:12</span>`}
 </div><p class="tag">${x[1]}</p><h3>${x[0]}</h3><p>${mag?'6 chapters • panel every stage':'Face • hair • outfit • scene'}</p></div>`}
@@ -153,8 +190,7 @@ render('fantasyGrid',[['Create Yours','AI FANTASY','fantasy','YOURS'],
 render('liveGrid',[['Zara Live AI','LIVE AI','fantasy melanin wet solo','ZARA LIVE'],
 ['Eva Live AI','LIVE AI','fantasy trans','EVA LIVE'],['Create Live','VIP','fantasy','CREATE']]);
 let catData={'Main Acts':['Solo','Group','Trans','Closeup','Fantasy','Magazine'],
-'Bodies / Ethnicity':['Melanin','Wet','Pool','Suite','Shower'],
-'Camera / Scene':['Closeup','Wet','Group','Solo','Fantasy']};
+'Scene':['Melanin','Wet','Pool','Suite','Shower']};
 cats.innerHTML=Object.entries(catData).map(([k,v])=>`<h3 class="gold">${k}</h3>`+
 v.map(x=>`<span class="pill" onclick="catFilter('${x.toLowerCase()}')">${x}</span>`).join('')).join('');
 let fs=['all','melanin','solo','group','wet','trans','closeup','fantasy','magazine'],active='all';
@@ -165,67 +201,72 @@ function filterCards(){let q=document.getElementById('q').value.toLowerCase();
 document.querySelectorAll('.card.item').forEach(c=>c.style.display=
 ((active=='all'||c.dataset.tags.includes(active))&&c.innerText.toLowerCase().includes(q))?'':'none')}
 function getLib(){return JSON.parse(localStorage.getItem('cvLib')||'[]')}
-function drawLib(){let l=getLib();if(l.length)libraryBox.innerHTML=l.map(x=>`<span class="pill">♥ ${x}</span>`).join('')}
+function drawLib(){let l=getLib();if(l.length)libraryBox.innerHTML=
+l.map(x=>`<span class="pill" onclick="reopenLib('${x.replace(/'/g,"")}')">♥ ${x}</span>`).join('')}
+function reopenLib(t){let c=[...document.querySelectorAll('.card.item')].find(x=>x.dataset.title==t);
+if(c)c.click();else alert(t)}
 function saveFav(t){t=t||pTitle.textContent;let l=getLib();if(!l.includes(t))l.unshift(t);
 localStorage.setItem('cvLib',JSON.stringify(l.slice(0,12)));drawLib();alert('Saved: '+t)}
 drawLib();
-                     </script><script>
+  </script><script>
 let scene,camera,renderer,humans=[],playing=true,raf,t0=0,camMode=0,charMode=0,curTags='';
 const chars=[{skin:0x8a4b2a,hair:0x120800,outfit:0xf5c542},{skin:0x5c3317,hair:0x000000,outfit:0xff2e88},
 {skin:0xb07a4a,hair:0x2b1600,outfit:0x00a6ff},{skin:0x6b3a1f,hair:0x1a0033,outfit:0xa100ff}];
 let floorMat,rimLight,dropPoints;
-function limb(r,len,mat){let m=new THREE.Mesh(new THREE.CylinderGeometry(r,r*.72,len,20),mat);
-[-len/2,len/2].forEach(y=>{let s=new THREE.Mesh(new THREE.SphereGeometry(r,20,20),mat);s.position.y=y;m.add(s)});return m}
+function limb(r,len,mat){let m=new THREE.Mesh(new THREE.CylinderGeometry(r,r*.7,len,20),mat);
+[-len/2,len/2].forEach(y=>{let s=new THREE.Mesh(new THREE.SphereGeometry(r*.92,20,20),mat);s.position.y=y;m.add(s)});return m}
 function makeHuman(cfg,x,scale){
-let mat=new THREE.MeshStandardMaterial({color:cfg.skin,roughness:.55,metalness:.02});
+let mat=new THREE.MeshStandardMaterial({color:cfg.skin,roughness:.58,metalness:.02});
 let hairMat=new THREE.MeshStandardMaterial({color:cfg.hair,roughness:.85});
-let outMat=new THREE.MeshStandardMaterial({color:cfg.outfit,roughness:.35,metalness:.25});
+let outMat=new THREE.MeshStandardMaterial({color:cfg.outfit,roughness:.4,metalness:.15});
 let g=new THREE.Group(),p={};
-let hips=new THREE.Mesh(new THREE.SphereGeometry(.42,28,28),mat);
-hips.scale.set(1.15,.78,.82);hips.position.y=1.55;g.add(hips);
-let bottom=new THREE.Mesh(new THREE.CylinderGeometry(.4,.36,.28,24),outMat);
-bottom.scale.z=.8;bottom.position.y=1.52;g.add(bottom);
-let waist=new THREE.Mesh(new THREE.CylinderGeometry(.23,.33,.55,24),mat);waist.position.y=1.98;g.add(waist);
-let chest=new THREE.Mesh(new THREE.SphereGeometry(.42,28,28),mat);
-chest.scale.set(1.05,1.02,.76);chest.position.y=2.48;g.add(chest);
-[-1,1].forEach(s=>{let b=new THREE.Mesh(new THREE.SphereGeometry(.185,24,24),mat);
-b.position.set(.19*s,2.42,.29);g.add(b);
-let cup=new THREE.Mesh(new THREE.SphereGeometry(.19,24,24),outMat);
-cup.scale.set(1,1,.55);cup.position.set(.19*s,2.42,.36);g.add(cup)});
-let neck=limb(.1,.26,mat);neck.position.y=2.94;g.add(neck);
-let head=new THREE.Mesh(new THREE.SphereGeometry(.3,32,32),mat);
-head.scale.set(.86,1.12,.92);head.position.y=3.32;g.add(head);
-[-1,1].forEach(s=>{let eye=new THREE.Mesh(new THREE.SphereGeometry(.032,12,12),
-new THREE.MeshBasicMaterial({color:0xffffff}));eye.position.set(.1*s,3.38,.26);g.add(eye);
-let pupil=new THREE.Mesh(new THREE.SphereGeometry(.016,12,12),
-new THREE.MeshBasicMaterial({color:0x000000}));pupil.position.set(.1*s,3.38,.29);g.add(pupil);
-let brow=new THREE.Mesh(new THREE.BoxGeometry(.11,.018,.02),hairMat);
-brow.position.set(.1*s,3.47,.27);brow.rotation.z=-.15*s;g.add(brow)});
-let nose=new THREE.Mesh(new THREE.SphereGeometry(.035,12,12),mat);
-nose.scale.set(.7,1.3,.7);nose.position.set(0,3.3,.28);g.add(nose);
-let lips=new THREE.Mesh(new THREE.SphereGeometry(.07,16,16),
-new THREE.MeshStandardMaterial({color:0xa8324a,roughness:.4}));
-lips.scale.set(1.25,.45,.5);lips.position.set(0,3.18,.26);g.add(lips);
-let hair=new THREE.Mesh(new THREE.SphereGeometry(.325,32,32),hairMat);
-hair.scale.set(.96,1.18,.98);hair.position.set(0,3.42,-.09);g.add(hair);
-let hairBack=new THREE.Mesh(new THREE.CylinderGeometry(.27,.2,1.05,20),hairMat);
-hairBack.position.set(0,2.82,-.24);g.add(hairBack);
+let hips=new THREE.Mesh(new THREE.SphereGeometry(.4,28,28),mat);
+hips.scale.set(1.12,.76,.8);hips.position.y=1.58;g.add(hips);
+let bottom=new THREE.Mesh(new THREE.CylinderGeometry(.44,.38,.34,24),outMat);
+bottom.scale.z=.82;bottom.position.y=1.56;g.add(bottom);
+let waist=new THREE.Mesh(new THREE.CylinderGeometry(.21,.31,.55,24),mat);waist.position.y=2.0;g.add(waist);
+let chest=new THREE.Mesh(new THREE.SphereGeometry(.4,28,28),mat);
+chest.scale.set(1.02,1,.74);chest.position.y=2.5;g.add(chest);
+let top=new THREE.Mesh(new THREE.CylinderGeometry(.42,.36,.34,24),outMat);
+top.scale.z=.78;top.position.y=2.46;g.add(top);
+[-1,1].forEach(s=>{let strap=new THREE.Mesh(new THREE.BoxGeometry(.07,.34,.03),outMat);
+strap.position.set(.22*s,2.72,.27);strap.rotation.z=.18*s;g.add(strap)});
+let neck=limb(.09,.26,mat);neck.position.y=2.96;g.add(neck);
+let head=new THREE.Mesh(new THREE.SphereGeometry(.29,32,32),mat);
+head.scale.set(.84,1.12,.9);head.position.y=3.34;g.add(head);
+[-1,1].forEach(s=>{let eye=new THREE.Mesh(new THREE.SphereGeometry(.028,12,12),
+new THREE.MeshBasicMaterial({color:0xffffff}));eye.scale.set(1.3,.75,.6);
+eye.position.set(.095*s,3.4,.245);g.add(eye);
+let pupil=new THREE.Mesh(new THREE.SphereGeometry(.014,12,12),
+new THREE.MeshBasicMaterial({color:0x1a0b00}));pupil.position.set(.095*s,3.4,.27);g.add(pupil);
+let brow=new THREE.Mesh(new THREE.BoxGeometry(.1,.016,.02),hairMat);
+brow.position.set(.095*s,3.485,.25);brow.rotation.z=-.12*s;g.add(brow);
+let cheek=new THREE.Mesh(new THREE.SphereGeometry(.055,12,12),
+new THREE.MeshStandardMaterial({color:0x9a4a3a,roughness:.7,transparent:true,opacity:.45}));
+cheek.scale.set(1,.7,.35);cheek.position.set(.15*s,3.28,.21);g.add(cheek)});
+let nose=new THREE.Mesh(new THREE.SphereGeometry(.03,12,12),mat);
+nose.scale.set(.65,1.25,.65);nose.position.set(0,3.32,.26);g.add(nose);
+let lips=new THREE.Mesh(new THREE.SphereGeometry(.055,16,16),
+new THREE.MeshStandardMaterial({color:0x8f2f42,roughness:.45}));
+lips.scale.set(1.3,.42,.45);lips.position.set(0,3.2,.245);g.add(lips);
+let hair=new THREE.Mesh(new THREE.SphereGeometry(.315,32,32),hairMat);
+hair.scale.set(.94,1.16,.96);hair.position.set(0,3.44,-.09);g.add(hair);
+let hairBack=new THREE.Mesh(new THREE.CylinderGeometry(.26,.19,1.05,20),hairMat);
+hairBack.position.set(0,2.84,-.23);g.add(hairBack);
 p.arms=[];p.legs=[];
-[-1,1].forEach(s=>{let arm=new THREE.Group();arm.position.set(.47*s,2.68,0);
-let up=limb(.125,.62,mat);up.position.y=-.31;arm.add(up);
-let fore=new THREE.Group();fore.position.y=-.62;let fo=limb(.095,.58,mat);fo.position.y=-.29;fore.add(fo);arm.add(fore);
-arm.rotation.z=.26*s;g.add(arm);p.arms.push({arm,fore});
-let leg=new THREE.Group();leg.position.set(.22*s,1.42,0);
-let th=limb(.185,.72,mat);th.position.y=-.36;leg.add(th);
-let shin=new THREE.Group();shin.position.y=-.72;let sh=limb(.125,.68,mat);sh.position.y=-.34;shin.add(sh);leg.add(shin);
+[-1,1].forEach(s=>{let arm=new THREE.Group();arm.position.set(.45*s,2.7,0);
+let up=limb(.11,.62,mat);up.position.y=-.31;arm.add(up);
+let fore=new THREE.Group();fore.position.y=-.62;let fo=limb(.085,.58,mat);fo.position.y=-.29;fore.add(fo);arm.add(fore);
+arm.rotation.z=.24*s;g.add(arm);p.arms.push({arm,fore});
+let leg=new THREE.Group();leg.position.set(.21*s,1.45,0);
+let th=limb(.17,.74,mat);th.position.y=-.37;leg.add(th);
+let shin=new THREE.Group();shin.position.y=-.74;let sh=limb(.11,.7,mat);sh.position.y=-.35;shin.add(sh);leg.add(shin);
 g.add(leg);p.legs.push({leg,shin})});
 p.hips=hips;p.chest=chest;p.head=head;
-g.position.set(x,-1.75,0);g.scale.setScalar(scale);scene.add(g);
+g.position.set(x,-1.78,0);g.scale.setScalar(scale);scene.add(g);
 return{g,p,phase:Math.random()*6}}
-function buildScene(tags){
-humans.forEach(h=>scene.remove(h.g));humans=[];
-let count=tags.includes('group')?3:1;
-let xs=count==3?[-1.15,0,1.15]:[0];
+function buildScene(tags){humans.forEach(h=>scene.remove(h.g));humans=[];
+let count=tags.includes('group')?3:1,xs=count==3?[-1.15,0,1.15]:[0];
 xs.forEach((x,i)=>humans.push(makeHuman(chars[(charMode+i)%chars.length],x,count==3?.82:1)));
 floorMat.color.set(tags.includes('pool')||tags.includes('wet')?0x003b5c:
 tags.includes('suite')?0x3a2408:0x1a0b2e);
@@ -243,7 +284,7 @@ let key=new THREE.DirectionalLight(0xfff1d6,1.25);key.position.set(3,5,4);scene.
 rimLight=new THREE.PointLight(0xff2e88,1.8,12);rimLight.position.set(-3,2,-2);scene.add(rimLight);
 floorMat=new THREE.MeshStandardMaterial({color:0x1a0b2e,roughness:.2,metalness:.35});
 let floor=new THREE.Mesh(new THREE.CircleGeometry(2.6,40),floorMat);
-floor.rotation.x=-Math.PI/2;floor.position.y=-1.78;scene.add(floor);
+floor.rotation.x=-Math.PI/2;floor.position.y=-1.8;scene.add(floor);
 let geo=new THREE.BufferGeometry(),pts=[];
 for(let i=0;i<350;i++)pts.push((Math.random()-.5)*5,Math.random()*4-1.5,(Math.random()-.5)*2);
 geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
@@ -253,15 +294,15 @@ function resize3D(){renderer.setSize(pStage.clientWidth,pStage.clientHeight,fals
 camera.aspect=pStage.clientWidth/pStage.clientHeight;camera.updateProjectionMatrix()}
 function animate(ts){if(!player.classList.contains('open'))return;raf=requestAnimationFrame(animate);
 let t=ts/1000;
-if(playing){t0+=.016;humans.forEach((h,hi)=>{let tt=t+h.phase;
-h.g.rotation.y=Math.sin(tt*.45)*.5;h.g.position.y=-1.75+Math.sin(tt*2)*.04;
+if(playing){t0+=.016;humans.forEach(h=>{let tt=t+h.phase;
+h.g.rotation.y=Math.sin(tt*.45)*.5;h.g.position.y=-1.78+Math.sin(tt*2)*.04;
 h.p.hips.rotation.z=Math.sin(tt*2)*.08;h.p.chest.rotation.z=Math.sin(tt*2+1)*.05;
 h.p.head.rotation.z=Math.sin(tt*.8)*.09;h.p.head.rotation.y=Math.sin(tt*.6)*.25;
 h.p.arms.forEach((a,i)=>{a.arm.rotation.x=Math.sin(tt*2+i*3.14)*.42;
 a.fore.rotation.x=-.5+Math.sin(tt*2.4+i)*.32});
 h.p.legs.forEach((l,i)=>{l.leg.rotation.x=Math.sin(tt*2+i*3.14)*.2;
 l.shin.rotation.x=.16+Math.max(0,Math.sin(tt*2+i*3.14))*.28})});
-if(dropPoints.visible){dropPoints.position.y=-((t*.7)%1.2)}
+if(dropPoints.visible)dropPoints.position.y=-((t*.7)%1.2);
 pFill.style.width=((t0%30)/30*100)+'%'}
 let c=[[0,.4,6.4],[2.6,.7,5],[0,1.45,3.6],[-2.6,.2,5]][camMode];
 camera.position.set(c[0],c[1],c[2]);camera.lookAt(0,.35,0);renderer.render(scene,camera)}
@@ -275,9 +316,9 @@ function cycleChar(){charMode=(charMode+1)%chars.length;buildScene(curTags)}
 function openReader(title,meta){rTitle.textContent=title;reader.classList.add('open');
 rBody.innerHTML=`<p class="tag">${meta} • FREE CHAPTER 1</p><h2>${title}</h2>
 <p><b>Chapters:</b> 1 Free • 2-6 Locked • Interactive VIP</p>
-<div class="rPanel" style="background:linear-gradient(160deg,#2b1600,#8a4b16,#ff2e88)"><div class="figure"></div><div class="big">PANEL 1</div></div>
+<div class="rPanel" style="background:linear-gradient(160deg,#2b1600,#8a4b16,#ff2e88)">${arts[0]}<div class="big">PANEL 1</div></div>
 <p>The suite lights dimmed. She stepped into the scene knowing the night belonged to her.</p>
-<div class="rPanel" style="background:linear-gradient(135deg,#003b5c,#00a6ff)"><div class="drops"></div><div class="figure"></div><div class="big">PANEL 2</div></div>
+<div class="rPanel" style="background:linear-gradient(135deg,#003b5c,#00a6ff)"><div class="drops"></div>${arts[2]}<div class="big">PANEL 2</div></div>
 <p>Chapter 2 unlocks with READ $4.99. Download and custom ending in VIP.</p>
 <button class="btn" onclick="alert('Payment connects Stage 4')">UNLOCK FULL STORY</button>`}
 document.addEventListener('click',e=>{let c=e.target.closest('.card.item');if(!c)return;
