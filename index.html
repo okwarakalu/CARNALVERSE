@@ -1,49 +1,43 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CARNALVERSE - Videos, Magazine, AI Fantasy</title>
+<title>CARNALVERSE</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#050505;color:#fff;font-family:Arial}
+*{box-sizing:border-box}body{margin:0;background:#050505;color:#fff;font-family:Arial;overflow-x:hidden}
 a{color:#fff;text-decoration:none}.gold{color:#f5c542}
-header{position:sticky;top:0;z-index:60;background:#000f;border-bottom:1px solid #f5c542;padding:12px 14px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.logo{display:flex;align-items:center;gap:9px;font-size:23px;font-weight:900;letter-spacing:.5px}
-.mark{width:46px;height:46px;border-radius:50%;position:relative;flex:0 0 46px;
-background:radial-gradient(circle at 35% 30%,#ffe29a,#f5c542 38%,#7b00ff 78%,#1a0033);
-box-shadow:0 0 22px #f5c54288}
-.mark:before{content:"C";position:absolute;left:8px;top:1px;font-size:34px;font-weight:900;color:#000}
-.mark:after{content:"V";position:absolute;right:6px;bottom:0;font-size:27px;font-weight:900;color:#fff;text-shadow:0 2px 8px #000}
-.headbtns{display:flex;gap:7px}
-.btn{background:linear-gradient(135deg,#f5c542,#ff6a00);color:#000;border:0;padding:11px 14px;border-radius:99px;font-weight:900;cursor:pointer}
-.btn2{background:#111;color:#fff;border:1px solid #f5c542;padding:11px 14px;border-radius:99px;font-weight:900;cursor:pointer}
-nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:13px 0 3px;font-weight:900;font-size:14px}
-.hero{position:relative;overflow:hidden;padding:54px 22px 64px;
-background:radial-gradient(circle at 85% 15%,#ff2e8866,transparent 34%),radial-gradient(circle at 12% 92%,#7b00ff66,transparent 40%),linear-gradient(135deg,#2b1600,#000 52%,#2b0057)}
-.heroArt{position:absolute;right:-28px;top:18px;width:250px;height:330px;opacity:.95}
-.heroArt .fig{position:absolute;bottom:0;width:105px;height:235px;border-radius:48% 48% 42% 42%/36% 36% 64% 64%;
-background:radial-gradient(circle at 35% 20%,#ffd98a,#9a551d 50%,#160a00 80%);box-shadow:0 0 35px #f5c54255}
-.heroArt .f1{right:92px}.heroArt .f2{right:28px;height:270px;background:radial-gradient(circle at 35% 20%,#fff0c2,#c98a2d 48%,#241005 80%)}
-.heroArt .f3{right:-38px;height:215px;background:radial-gradient(circle at 35% 20%,#ffc2dd,#8a2b5c 50%,#1f0011 82%)}
-.heroArt span{position:absolute;background:#000c;border:1px solid #f5c542;color:#f5c542;padding:6px 9px;border-radius:99px;font-size:11px;font-weight:900}
-.heroArt .s1{right:150px;top:18px}.heroArt .s2{right:62px;top:58px}.heroArt .s3{right:118px;top:104px}
-.drops{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px);background-size:32px 27px;opacity:.32}
-.hero h1{position:relative;z-index:2;font-size:clamp(44px,11vw,86px);line-height:.9;margin:12px 0;text-shadow:0 4px 24px #000}
-.hero p,.hero button{position:relative;z-index:2}
+header{position:sticky;top:0;z-index:60;background:#000;border-bottom:1px solid #f5c542;padding:10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.logo{display:flex;align-items:center;gap:7px;font-size:18px;font-weight:900;white-space:nowrap}
+.mark{width:38px;height:38px;border-radius:50%;position:relative;flex:0 0 38px;background:radial-gradient(circle at 35% 30%,#ffe29a,#f5c542 38%,#7b00ff 78%,#1a0033)}
+.mark:before{content:"C";position:absolute;left:6px;font-size:28px;font-weight:900;color:#000}
+.mark:after{content:"V";position:absolute;right:5px;bottom:0;font-size:22px;font-weight:900;color:#fff}
+.headbtns{display:flex;gap:6px}
+.btn{background:linear-gradient(135deg,#f5c542,#ff6a00);color:#000;border:0;padding:10px 12px;border-radius:99px;font-weight:900;font-size:13px;cursor:pointer}
+.btn2{background:#111;color:#fff;border:1px solid #f5c542;padding:10px 12px;border-radius:99px;font-weight:900;font-size:13px;cursor:pointer}
+nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:12px 0 3px;font-weight:900;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:46px 20px 54px;background:radial-gradient(circle at 85% 15%,#ff2e8866,transparent 34%),linear-gradient(135deg,#2b1600,#000 52%,#2b0057)}
+.panels{position:absolute;right:8px;top:54px;display:flex;gap:7px;transform:rotate(4deg)}
+.panel{width:74px;height:150px;border:1px solid #f5c542;border-radius:13px;position:relative;overflow:hidden}
+.panel b{position:absolute;left:7px;bottom:7px;font-size:11px;z-index:3}
+.p1{background:linear-gradient(160deg,#003b5c,#00a6ff)}.p2{background:linear-gradient(160deg,#3b0057,#a100ff)}.p3{background:linear-gradient(160deg,#57002e,#ff2e88)}
+.sil{position:absolute;right:0;bottom:0;width:66px;height:140px;background:#160a00;clip-path:polygon(42% 0,58% 0,60% 10%,72% 24%,62% 42%,78% 62%,68% 100%,54% 100%,50% 72%,42% 100%,28% 100%,24% 62%,38% 42%,28% 24%,40% 10%)}
+.sil:before{content:"";position:absolute;left:22px;top:-4px;width:24px;height:24px;border-radius:50%;background:#160a00}
+.hero h1{position:relative;z-index:2;font-size:clamp(42px,11vw,82px);line-height:.9;margin:12px 0;text-shadow:0 4px 24px #000}
+.hero p,.hero button{position:relative;z-index:2;max-width:62%}
 .tag{color:#f5c542;font-weight:900;font-size:12px;letter-spacing:1px}
 .section{padding:28px 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px}
-.card{background:#101010;border:1px solid #333;border-radius:16px;padding:12px;cursor:pointer;transition:.25s}
-.card:hover{border-color:#f5c542;transform:translateY(-4px)}
-.card h3{margin:8px 2px;font-size:20px}.card p{color:#bbb;line-height:1.45;margin:5px 2px}
+.card{background:#101010;border:1px solid #333;border-radius:16px;padding:12px;cursor:pointer}
+.card:hover{border-color:#f5c542}.card h3{margin:8px 2px;font-size:20px}.card p{color:#bbb;line-height:1.45;margin:5px 2px}
 .thumb{height:165px;border-radius:13px;position:relative;overflow:hidden}
-.thumb:before{content:"";position:absolute;width:185px;height:185px;border-radius:50%;right:-48px;top:-58px;background:radial-gradient(circle,#fff,transparent 65%);opacity:.5}
-.figure{position:absolute;right:22px;bottom:-18px;width:92px;height:150px;border-radius:48% 48% 42% 42%/38% 38% 62% 62%;background:radial-gradient(circle at 35% 22%,#ffd98a,#9a551d 48%,#1a0b00 78%);box-shadow:-48px 28px 0 #3a1c05aa}
-.figure.two{box-shadow:-52px 24px 0 #5b3413cc,-104px 42px 0 #241005aa}
+.figure{position:absolute;right:8px;bottom:0;width:86px;height:155px;background:linear-gradient(#ffd98a,#9a551d 55%,#160a00);clip-path:polygon(42% 0,58% 0,60% 10%,74% 25%,62% 43%,80% 63%,69% 100%,55% 100%,50% 72%,43% 100%,28% 100%,22% 63%,38% 43%,26% 25%,40% 10%)}
+.figure.two{box-shadow:none;filter:drop-shadow(-46px 8px 0 #3a1c05)}
+.drops{position:absolute;inset:0;background-image:radial-gradient(circle,#fff 1px,transparent 2px);background-size:32px 27px;opacity:.35}
 .play,.price{position:absolute;z-index:4;left:13px;bottom:13px;background:#f5c542;color:#000;font-weight:900}
 .play{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .price{padding:8px 11px;border-radius:99px}
 .dur,.views{position:absolute;z-index:4;background:#000c;padding:5px 8px;border-radius:7px;font-size:12px;font-weight:900}
 .dur{right:10px;bottom:10px}.views{left:12px;top:11px}
 .hd{position:absolute;z-index:4;right:10px;top:10px;background:#f5c542;color:#000;padding:5px 8px;border-radius:7px;font-size:11px;font-weight:900}
-.big{position:absolute;z-index:3;left:13px;top:43px;font-size:31px;font-weight:900;line-height:.95;text-shadow:0 3px 14px #000;max-width:72%}
+.big{position:absolute;z-index:3;left:13px;top:43px;font-size:31px;font-weight:900;line-height:.95;text-shadow:0 3px 14px #000;max-width:68%}
 .pill{display:inline-block;background:#151515;border:1px solid #444;border-radius:99px;padding:9px 13px;margin:4px;cursor:pointer;font-weight:bold}
 .pill.on{border-color:#f5c542;color:#f5c542}
 .search{width:100%;padding:15px;border-radius:99px;border:1px solid #555;background:#111;color:#fff;font-size:16px}
@@ -52,8 +46,7 @@ background:radial-gradient(circle at 35% 20%,#ffd98a,#9a551d 50%,#160a00 80%);bo
 footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 </style></head><body>
 <div id="gate"><div class="box"><div class="mark" style="margin:auto"></div>
-<p class="tag">18+ ONLY • RAW EROTIC FICTION</p>
-<h1>CARNAL<span class="gold">VERSE</span></h1>
+<p class="tag">18+ ONLY • RAW EROTIC FICTION</p><h1>CARNAL<span class="gold">VERSE</span></h1>
 <p>Videos • Extreme Erotic Magazine • AI Fantasy<br>All characters synthetic adults.</p>
 <button class="btn" onclick="enter()">I AM 18+ ENTER</button></div></div>
 <header><div class="top">
@@ -64,30 +57,27 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <a href="#characters">Characters</a><a href="#channels">Channels</a><a href="#photos">Photos</a>
 <a href="#shorts">Shorts</a><a href="#fantasy">💜 AI Fantasy</a><a href="#live">Live AI</a>
 <a href="#community">Community</a><a href="#premium">Premium</a></nav></header>
-<section class="hero">
-<div class="heroArt"><div class="drops"></div>
-<span class="s1">WET</span><span class="s2">GROUP</span><span class="s3">MAGAZINE</span>
-<div class="fig f1"></div><div class="fig f2"></div><div class="fig f3"></div></div>
-<p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP • RAW MAGAZINE</p>
+<section class="hero"><div class="panels">
+<div class="panel p1"><div class="sil"></div><b>WET ZARA</b></div>
+<div class="panel p2"><div class="sil"></div><b>GROUP</b></div>
+<div class="panel p3"><div class="sil"></div><b>MAGAZINE</b></div></div>
+<p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP</p>
 <h1>ENTER THE<br><span class="gold">CARNALVERSE</span></h1>
-<p>Top-site videos plus extreme erotic fictional magazine stories, 3D panel for every stage, read online or download book.</p>
+<p>Top-site videos plus extreme erotic magazine stories, 3D panel every stage, read online or download book.</p>
 <button class="btn" onclick="go('videos')">WATCH TRENDING</button>
 <button class="btn2" onclick="go('magazine')">READ MAGAZINE</button></section>
-<section class="section"><input class="search" id="q" placeholder="Search wet, solo, group, Zara, magazine story..." oninput="filterCards()">
+<section class="section"><input class="search" id="q" placeholder="Search wet, solo, group, Zara, magazine..." oninput="filterCards()">
 <div style="margin-top:12px" id="filters"></div></section><section class="section" id="videos"><h2>🔥 Videos: Trending Now</h2>
 <p>Trending • Newest • Most Viewed • Top Rated • Longest • 4K • VR 3D</p>
 <div class="grid" id="videoGrid"></div></section>
 
-<section class="section" id="magazine">
-<p class="tag">CARNALVERSE MAGAZINE • AUTO-GENERATED DAILY</p>
+<section class="section" id="magazine"><p class="tag">CARNALVERSE MAGAZINE • AUTO-GENERATED DAILY</p>
 <h2>📖 Extreme Erotic Stories</h2>
-<p>Raw fictional adult stories, no soft romance filter. Every stage matched with a 3D image panel.</p>
-<p><b>Versions:</b> FREE Chapter 1 • READ ONLINE $4.99 • DOWNLOAD BOOK $9.99 • VIP INTERACTIVE $19.99 • CUSTOM STORY $29.99</p>
-<div class="grid" id="magGrid"></div>
-<h3 class="gold">Magazine Shelves</h3>
-<div><span class="pill">Melanin Heat Stories</span><span class="pill">Wet Stories</span>
-<span class="pill">Solo Diary</span><span class="pill">Group Stories</span>
-<span class="pill">Trans Fantasy</span><span class="pill">Close-Up Visual Novel</span>
+<p>Raw fictional adult stories. Every stage matched with a 3D image panel.</p>
+<p><b>Versions:</b> FREE Chapter 1 • READ $4.99 • DOWNLOAD BOOK $9.99 • VIP INTERACTIVE $19.99 • CUSTOM $29.99</p>
+<div class="grid" id="magGrid"></div><h3 class="gold">Magazine Shelves</h3>
+<div><span class="pill">Melanin Heat Stories</span><span class="pill">Wet Stories</span><span class="pill">Solo Diary</span>
+<span class="pill">Group Stories</span><span class="pill">Trans Fantasy</span><span class="pill">Close-Up Visual Novel</span>
 <span class="pill">AI Custom Story</span></div></section>
 
 <section class="section" id="categories"><h2>Categories</h2>
@@ -114,16 +104,14 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <section class="section" id="community"><h2>Community</h2><div class="grid">
 <div class="card"><h3>Story Requests</h3><p>Vote next magazine issue</p></div>
 <div class="card"><h3>Playlists / Bookshelf</h3><p>Saved videos and downloaded books</p></div>
-<div class="card"><h3>Top Members</h3><p>Ratings and comments</p></div>
-</div></section>
+<div class="card"><h3>Top Members</h3><p>Ratings and comments</p></div></div></section>
 
 <section class="section" id="premium"><h2>Premium</h2><div class="grid">
 <div class="card"><h3>FREE $0</h3><p>Teasers + Magazine Chapter 1</p></div>
 <div class="card"><h3 class="gold">PREMIUM $14.99</h3><p>Full videos, magazine reading, HD downloads</p>
 <button class="btn" onclick="locked('Premium')">GO PREMIUM</button></div>
 <div class="card"><h3 class="gold">VIP $29.99</h3><p>4K, interactive stories, custom AI, credits</p>
-<button class="btn" onclick="locked('VIP')">GO VIP</button></div>
-</div></section>
+<button class="btn" onclick="locked('VIP')">GO VIP</button></div></div></section>
 
 <footer><b>CARNALVERSE</b> • 18+ Only<br>
 All characters and stories synthetic adult fiction. No real persons depicted.<br>
@@ -131,7 +119,7 @@ Terms • Privacy • DMCA • Synthetic Records • Support</footer><script>
 function enter(){localStorage.setItem('cv18','1');gate.style.display='none'}
 if(localStorage.getItem('cv18'))gate.style.display='none';
 function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
-function locked(n){alert(n+'\n\n18+ Synthetic Adult Content\nNext: login, payment, reader, streaming, download.')}
+function locked(n){alert(n+'\n\n18+ Synthetic Adult Content\nNext: reader, payment, streaming, download.')}
 function bg(t){
 if(t.includes('magazine'))return 'linear-gradient(160deg,#2b1600,#8a4b16 45%,#ff2e88 110%)';
 if(t.includes('wet'))return 'linear-gradient(135deg,#003b5c,#00a6ff 55%,#00101f)';
@@ -140,22 +128,18 @@ if(t.includes('trans'))return 'linear-gradient(135deg,#57002e,#ff2e88 55%,#1f001
 if(t.includes('fantasy'))return 'linear-gradient(135deg,#1b0057,#6a00ff 55%,#ff6a00)';
 if(t.includes('closeup'))return 'linear-gradient(135deg,#571f00,#ff6a00 55%,#1f0a00)';
 if(t.includes('solo'))return 'linear-gradient(135deg,#4a2b00,#c98a2d 55%,#170d00)';
-return 'linear-gradient(135deg,#2b1600,#f5c542 55%,#1a0b00)';
-}
-function card(x,i){
-var t=x[2],label=x[3],mag=!!x[4];
+return 'linear-gradient(135deg,#2b1600,#f5c542 55%,#1a0b00)'}
+function card(x,i){var t=x[2],mag=!!x[4];
 return '<div class="card item" data-tags="'+t+'" onclick="locked(\''+x[0]+'\')">'
 +'<div class="thumb" style="background:'+bg(t)+'">'
 +(t.includes('wet')?'<div class="drops"></div>':'')
 +'<div class="figure'+(t.includes('group')?' two':'')+'"></div>'
 +'<span class="views">'+(mag?'📖 ISSUE '+(i+1):'▶ '+(2.9-i*.3).toFixed(1)+'M')+'</span>'
-+'<span class="hd">'+(mag?'3D PANELS':(i%3?'HD':'4K'))+'</span>'
-+'<div class="big">'+label+'</div>'
++'<span class="hd">'+(mag?'3D PANELS':(i%3?'HD':'4K'))+'</span><div class="big">'+x[3]+'</div>'
 +(mag?'<span class="price">'+x[4]+'</span><span class="dur">READ / DOWNLOAD</span>'
 :'<span class="play">▶</span><span class="dur">'+(8+i)+':'+(12+i*7%48)+'</span>')
 +'</div><p class="tag">'+x[1]+'</p><h3>'+x[0]+'</h3>'
-+'<p>'+(mag?'Raw erotic fiction • 6 chapters • image every stage':'18+ Synthetic 3D • Poster Teaser')+'</p></div>';
-}
++'<p>'+(mag?'Raw erotic fiction • 6 chapters • image every stage':'18+ Synthetic 3D • Poster Teaser')+'</p></div>'}
 function render(id,list){document.getElementById(id).innerHTML=list.map(card).join('')}
 render('videoGrid',[
 ['Wet Pool Night: Zara','MELANIN HEAT • WET SOLO','melanin wet solo closeup','WET ZARA'],
@@ -165,43 +149,35 @@ render('videoGrid',[
 ['Private Solo: Nala','SOLO HEAT • MELANIN','solo melanin','SOLO NALA'],
 ['Fantasy Lead: Eva','TRANS VERSE','trans fantasy','EVA'],
 ['Shower Dripping','WET VERSE • SOLO','wet solo melanin','DRIPPING'],
-['AI Custom Tease','FANTASY VERSE','fantasy closeup','AI YOURS']
-]);
+['AI Custom Tease','FANTASY VERSE','fantasy closeup','AI YOURS']]);
 render('magGrid',[
 ['Zara: Wet Pool Confession','MAGAZINE • MELANIN WET SOLO','magazine melanin wet solo','ZARA WET','$4.99'],
 ['Amara: Luxury Suite Group','MAGAZINE • GROUP MIXED','magazine group melanin','AMARA GROUP','$9.99 BOOK'],
 ['Nala: Private Solo Diary','MAGAZINE • SOLO CLOSE-UP','magazine solo closeup melanin','NALA SOLO','$4.99'],
 ['Eva: Fantasy Lead','MAGAZINE • TRANS FANTASY','magazine trans fantasy','EVA','$4.99'],
 ['Pool Party: Mixed Heat','MAGAZINE • GROUP WET','magazine group wet melanin','POOL PARTY','$9.99 BOOK'],
-['Your AI Lover: Custom Issue','MAGAZINE • AI CUSTOM','magazine fantasy','YOURS','$29.99 CUSTOM']
-]);
+['Your AI Lover: Custom Issue','MAGAZINE • AI CUSTOM','magazine fantasy','YOURS','$29.99 CUSTOM']]);
 render('charGrid',[
 ['ZARA','MELANIN LEAD • CURVY','melanin wet','ZARA'],['AMARA','MELANIN LEAD • ATHLETIC','melanin solo','AMARA'],
 ['NALA','MELANIN LEAD • SLIM','melanin solo','NALA'],['KAI','MALE LEAD • ATHLETIC','melanin group','KAI'],
-['LUNA','MIXED LEAD • CURVY','group wet','LUNA'],['EVA','TRANS LEAD • FANTASY','trans fantasy','EVA']
-]);
+['LUNA','MIXED LEAD • CURVY','group wet','LUNA'],['EVA','TRANS LEAD • FANTASY','trans fantasy','EVA']]);
 render('channelGrid',[
 ['Melanin Heat','CHANNEL','melanin','MELANIN'],['Wet Verse','CHANNEL','wet','WET'],
 ['Group Verse','CHANNEL','group','GROUP'],['Trans Verse','CHANNEL','trans','TRANS'],
-['Close-Up Verse','CHANNEL','closeup','POV'],['Fantasy Verse','CHANNEL','fantasy','AI']
-]);
+['Close-Up Verse','CHANNEL','closeup','POV'],['Fantasy Verse','CHANNEL','fantasy','AI']]);
 render('photoGrid',[
 ['Zara Wet Set','PHOTOS','melanin wet','ZARA'],['Amara Suite Set','PHOTOS','melanin','AMARA'],
-['Nala Solo Set','PHOTOS','solo melanin','NALA'],['Eva Fantasy Set','PHOTOS','trans fantasy','EVA']
-]);
+['Nala Solo Set','PHOTOS','solo melanin','NALA'],['Eva Fantasy Set','PHOTOS','trans fantasy','EVA']]);
 render('shortGrid',[
 ['15s Wet Close-Up','SHORTS','wet closeup','15s WET'],['30s Melanin Solo','SHORTS','melanin solo','30s SOLO'],
-['30s Group Tease','SHORTS','group','30s GROUP'],['Magazine Tease','SHORTS','magazine fantasy','READ TEASE']
-]);
+['30s Group Tease','SHORTS','group','30s GROUP'],['Magazine Tease','SHORTS','magazine fantasy','READ TEASE']]);
 render('fantasyGrid',[
 ['Create Yours','AI FANTASY','fantasy','YOURS'],['Custom Scene + Story','AI FANTASY','fantasy closeup magazine','CUSTOM'],
-['Private Library','AI FANTASY','fantasy wet','PRIVATE']
-]);
+['Private Library','AI FANTASY','fantasy wet','PRIVATE']]);
 render('liveGrid',[
 ['Zara Live AI','LIVE AI','fantasy melanin wet','ZARA LIVE'],
 ['Eva Live AI','LIVE AI','fantasy trans','EVA LIVE'],
-['Create Live Character','VIP LIVE AI','fantasy','CREATE']
-]);
+['Create Live Character','VIP LIVE AI','fantasy','CREATE']]);
 function pills(id,list){document.getElementById(id).innerHTML=list.map(function(x){
 return '<span class="pill" onclick="locked(\''+x+'\')">'+x+'</span>'}).join('')}
 pills('catActs',['Solo','Masturbation','Fingering','Jerking','Couple','Blowjob','Deepthroat','Handjob','Footjob','Titjob','Anal','DP','Creampie Style','Cumshot Style','Facial Style','Threesome','Group','Orgy','Lesbian','Gay','Bisexual','Trans']);
