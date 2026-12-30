@@ -17,8 +17,7 @@ nav{display:flex;gap:15px;overflow:auto;white-space:nowrap;padding:12px 0 3px;fo
 .hero{position:relative;overflow:hidden;padding:46px 20px 54px;background:radial-gradient(circle at 85% 15%,#ff2e8866,transparent 34%),linear-gradient(135deg,#2b1600,#000 52%,#2b0057)}
 .panels{position:absolute;right:8px;top:54px;display:flex;gap:7px;transform:rotate(4deg)}
 .panel{width:74px;height:150px;border:1px solid #f5c542;border-radius:13px;position:relative;overflow:hidden}
-.panel b{position:absolute;left:7px;bottom:7px;font-size:11px;z-index:3}
-.panel svg{position:absolute;right:2px;bottom:0;height:138px}
+.panel b{position:absolute;left:7px;bottom:7px;font-size:11px;z-index:3}.panel svg{position:absolute;right:2px;bottom:0;height:138px}
 .p1{background:linear-gradient(160deg,#003b5c,#00a6ff)}.p2{background:linear-gradient(160deg,#3b0057,#a100ff)}.p3{background:linear-gradient(160deg,#57002e,#ff2e88)}
 .hero h1{position:relative;z-index:2;font-size:clamp(42px,11vw,82px);line-height:.9;margin:12px 0;text-shadow:0 4px 24px #000}
 .hero p,.hero button{position:relative;z-index:2;max-width:62%}
@@ -61,15 +60,14 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 </style></head><body>
 <div id="gate"><div class="box"><div class="mark" style="margin:auto"></div>
 <p class="tag">18+ ONLY • SYNTHETIC ADULT FICTION</p><h1>CARNAL<span class="gold">VERSE</span></h1>
-<p>3D Videos • Erotic Magazine • AI Fantasy</p>
+<p>Real 3D Human Videos • Erotic Magazine • AI Fantasy</p>
 <button class="btn" onclick="enter()">I AM 18+ ENTER</button></div></div>
 <div id="auth"><div class="box"><h2 id="authTitle">Login</h2>
 <input class="inp" id="authName" placeholder="Username">
 <input class="inp" id="authPass" type="password" placeholder="Password">
 <button class="btn" style="width:100%" onclick="doAuth()">CONTINUE</button>
 <p><a href="#" onclick="toggleAuth(event)" id="authSwitch">New here? Create account</a></p>
-<button class="btn2" onclick="auth.style.display='none'">CLOSE</button>
-<p style="color:#888;font-size:13px">Device account now. Cloud account Stage 3 backend.</p></div></div>
+<button class="btn2" onclick="auth.style.display='none'">CLOSE</button></div></div>
 <header><div class="top"><a class="logo" href="#"><span class="mark"></span><span>CARNAL<span class="gold">VERSE</span></span></a>
 <div class="headbtns"><button class="btn2" id="loginBtn" onclick="authClick()">LOGIN</button>
 <button class="btn" onclick="go('premium')">PREMIUM</button></div></div>
@@ -80,12 +78,12 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <section class="hero"><div class="panels" id="heroPanels"></div>
 <p class="tag">MELANIN HEAT • WET • SOLO • GROUP • TRANS • CLOSE-UP</p>
 <h1>ENTER THE<br><span class="gold">CARNALVERSE</span></h1>
-<p>Animated 3D humanoids with face, hair, outfits and scenes. Magazine panel every stage.</p>
+<p>Real rigged 3D human model, skeletal animation, scenes. Magazine panel every stage.</p>
 <button class="btn" onclick="go('videos')">WATCH 3D</button>
 <button class="btn2" onclick="go('magazine')">READ MAGAZINE</button></section>
 <section class="section"><input class="search" id="q" placeholder="Search wet, solo, group, Zara, magazine..." oninput="filterCards()">
-<div style="margin-top:12px" id="filters"></div></section><section class="section" id="library"><h2>♥ Library / Bookshelf</h2><div id="libraryBox"><p style="color:#bbb">Saved items appear here. Tap to reopen.</p></div></section>
-<section class="section" id="videos"><h2>🔥 3D Videos: Trending Now</h2><div class="grid" id="videoGrid"></div></section>
+<div style="margin-top:12px" id="filters"></div></section><section class="section" id="library"><h2>♥ Library / Bookshelf</h2><div id="libraryBox"><p style="color:#bbb">Saved items appear here.</p></div></section>
+<section class="section" id="videos"><h2>🔥 Real 3D Human Videos</h2><div class="grid" id="videoGrid"></div></section>
 <section class="section" id="magazine"><p class="tag">CARNALVERSE MAGAZINE</p><h2>📖 Erotic Stories</h2>
 <p><b>FREE</b> Chapter 1 • READ $4.99 • DOWNLOAD $9.99 • VIP $19.99 • CUSTOM $29.99</p>
 <div class="grid" id="magGrid"></div></section>
@@ -102,11 +100,11 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <div class="card"><h3 class="gold">VIP $29.99</h3><p>Interactive, custom AI, credits</p></div></div></section>
 <footer><b>CARNALVERSE</b> • 18+ Only<br>All characters synthetic adult fiction.<br>Terms • Privacy • DMCA • Support</footer>
 <div id="player"><div class="pTop"><b id="pTitle">3D</b><button class="x" onclick="closePlayer()">×</button></div>
-<div id="pStage"><canvas id="pCanvas"></canvas><div id="pBadge">3D HUMANOID • LIVE</div></div>
+<div id="pStage"><canvas id="pCanvas"></canvas><div id="pBadge">LOADING REAL HUMAN...</div></div>
 <div class="pControls"><div id="pBar"><div id="pFill"></div></div>
 <div class="pRow"><button class="btn" id="playBtn" onclick="togglePlay()">⏸ PAUSE</button>
 <button class="btn2" onclick="camMode=(camMode+1)%4">CAMERA</button>
-<button class="btn2" onclick="cycleChar()">CHARACTER</button>
+<button class="btn2" onclick="cycleAnim()">ANIMATION</button>
 <button class="btn2" onclick="saveFav()">♥ SAVE</button>
 <button class="btn2" onclick="player.requestFullscreen&&player.requestFullscreen()">FULLSCREEN</button></div>
 <p id="pMeta" style="color:#bbb"></p></div></div>
@@ -114,6 +112,7 @@ footer{padding:30px 16px;border-top:1px solid #333;color:#aaa;line-height:1.7}
 <div id="rBody"></div><div class="pControls"><div class="pRow">
 <button class="btn" onclick="alert('Download unlocks Stage 4')">⬇ DOWNLOAD $9.99</button>
 <button class="btn2" onclick="saveFav(rTitle.textContent)">♥ SAVE</button></div></div></div><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script>
 function enter(){localStorage.setItem('cv18','1');gate.style.display='none'}
 if(localStorage.getItem('cv18'))gate.style.display='none';
@@ -130,7 +129,7 @@ if(n.length<3||p.length<4)return alert('Username 3+ chars, password 4+ chars');
 let users=JSON.parse(localStorage.getItem('cvUsers')||'{}');
 if(authMode=='signup'){if(users[n])return alert('Username taken');users[n]=p;
 localStorage.setItem('cvUsers',JSON.stringify(users))}
-else if(users[n]!==p)return alert('Wrong username or password. New? Create account.');
+else if(users[n]!==p)return alert('Wrong username or password.');
 localStorage.setItem('cvUser',n);auth.style.display='none';drawUser();alert('Welcome '+n)}
 function drawUser(){let u=localStorage.getItem('cvUser');loginBtn.textContent=u?('👤 '+u.toUpperCase()):'LOGIN'}
 drawUser();
@@ -157,9 +156,9 @@ function card(x,i){let mag=x[2].includes('magazine');
 return `<div class="card item" data-tags="${x[2]}" data-title="${x[0]}" data-meta="${x[1]}">
 <div class="thumb" style="background:${bg(x[2])}">${x[2].includes('wet')?'<div class="drops"></div>':''}
 ${arts[i%4]}<span class="views">${mag?'📖 ISSUE '+(i+1):'▶ '+(2.9-i*.3).toFixed(1)+'M'}</span>
-<span class="hd">${mag?'3D PANELS':'3D LIVE'}</span><div class="big">${x[3]}</div>
+<span class="hd">${mag?'3D PANELS':'REAL 3D'}</span><div class="big">${x[3]}</div>
 ${mag?`<span class="price">${x[4]}</span><span class="dur">READ</span>`:`<span class="play">▶</span><span class="dur">${8+i}:12</span>`}
-</div><p class="tag">${x[1]}</p><h3>${x[0]}</h3><p>${mag?'6 chapters • panel every stage':'Face • hair • outfit • scene'}</p></div>`}
+</div><p class="tag">${x[1]}</p><h3>${x[0]}</h3><p>${mag?'6 chapters • panel every stage':'Real rigged human • skeletal motion'}</p></div>`}
 function render(id,l){document.getElementById(id).innerHTML=l.map(card).join('')}
 render('videoGrid',[['Wet Pool Night: Zara','MELANIN • WET SOLO','melanin wet solo pool','WET ZARA'],
 ['Pool Party Mix','GROUP • WET','group wet melanin pool','GROUP POOL'],
@@ -176,11 +175,9 @@ render('magGrid',[['Zara: Wet Pool Confession','MAGAZINE • WET SOLO','magazine
 ['Pool Party Mixed Heat','MAGAZINE • GROUP WET','magazine group wet','POOL','$9.99'],
 ['Your AI Lover','MAGAZINE • CUSTOM','magazine fantasy','YOURS','$29.99']]);
 render('charGrid',[['ZARA','MELANIN LEAD','melanin wet solo','ZARA'],['AMARA','MELANIN LEAD','melanin solo suite','AMARA'],
-['NALA','MELANIN LEAD','melanin solo','NALA'],['KAI','MALE LEAD','melanin group suite','KAI'],
-['LUNA','MIXED LEAD','group wet pool','LUNA'],['EVA','TRANS LEAD','trans fantasy','EVA']]);
+['NALA','MELANIN LEAD','melanin solo','NALA'],['EVA','TRANS LEAD','trans fantasy','EVA']]);
 render('channelGrid',[['Melanin Heat','CHANNEL','melanin solo','MELANIN'],['Wet Verse','CHANNEL','wet solo','WET'],
-['Group Verse','CHANNEL','group','GROUP'],['Trans Verse','CHANNEL','trans fantasy','TRANS'],
-['Close-Up Verse','CHANNEL','closeup solo','POV'],['Fantasy Verse','CHANNEL','fantasy','AI']]);
+['Group Verse','CHANNEL','group','GROUP'],['Fantasy Verse','CHANNEL','fantasy','AI']]);
 render('photoGrid',[['Zara Wet Set','PHOTOS','melanin wet solo','ZARA'],['Amara Suite','PHOTOS','melanin solo suite','AMARA'],
 ['Nala Solo','PHOTOS','solo melanin','NALA'],['Eva Fantasy','PHOTOS','trans fantasy','EVA']]);
 render('shortGrid',[['Wet Close-Up','SHORTS','wet closeup solo','15s'],['Melanin Solo','SHORTS','melanin solo','30s'],
@@ -189,10 +186,8 @@ render('fantasyGrid',[['Create Yours','AI FANTASY','fantasy','YOURS'],
 ['Custom Scene + Story','AI FANTASY','fantasy magazine','CUSTOM'],['Private Library','AI FANTASY','fantasy wet solo','PRIVATE']]);
 render('liveGrid',[['Zara Live AI','LIVE AI','fantasy melanin wet solo','ZARA LIVE'],
 ['Eva Live AI','LIVE AI','fantasy trans','EVA LIVE'],['Create Live','VIP','fantasy','CREATE']]);
-let catData={'Main Acts':['Solo','Group','Trans','Closeup','Fantasy','Magazine'],
-'Scene':['Melanin','Wet','Pool','Suite','Shower']};
-cats.innerHTML=Object.entries(catData).map(([k,v])=>`<h3 class="gold">${k}</h3>`+
-v.map(x=>`<span class="pill" onclick="catFilter('${x.toLowerCase()}')">${x}</span>`).join('')).join('');
+cats.innerHTML=['Solo','Group','Trans','Closeup','Fantasy','Magazine','Melanin','Wet','Pool','Suite','Shower']
+.map(x=>`<span class="pill" onclick="catFilter('${x.toLowerCase()}')">${x}</span>`).join('');
 let fs=['all','melanin','solo','group','wet','trans','closeup','fantasy','magazine'],active='all';
 filters.innerHTML=fs.map((f,i)=>`<span class="pill${i?'':' on'}" onclick="setFilter('${f}',this)">${f.toUpperCase()}</span>`).join('');
 function setFilter(f,el){active=f;filters.querySelectorAll('.pill').forEach(p=>p.classList.remove('on'));if(el)el.classList.add('on');filterCards()}
@@ -203,123 +198,84 @@ document.querySelectorAll('.card.item').forEach(c=>c.style.display=
 function getLib(){return JSON.parse(localStorage.getItem('cvLib')||'[]')}
 function drawLib(){let l=getLib();if(l.length)libraryBox.innerHTML=
 l.map(x=>`<span class="pill" onclick="reopenLib('${x.replace(/'/g,"")}')">♥ ${x}</span>`).join('')}
-function reopenLib(t){let c=[...document.querySelectorAll('.card.item')].find(x=>x.dataset.title==t);
-if(c)c.click();else alert(t)}
+function reopenLib(t){let c=[...document.querySelectorAll('.card.item')].find(x=>x.dataset.title==t);if(c)c.click()}
 function saveFav(t){t=t||pTitle.textContent;let l=getLib();if(!l.includes(t))l.unshift(t);
 localStorage.setItem('cvLib',JSON.stringify(l.slice(0,12)));drawLib();alert('Saved: '+t)}
 drawLib();
   </script><script>
-let scene,camera,renderer,humans=[],playing=true,raf,t0=0,camMode=0,charMode=0,curTags='';
-const chars=[{skin:0x8a4b2a,hair:0x120800,outfit:0xf5c542},{skin:0x5c3317,hair:0x000000,outfit:0xff2e88},
-{skin:0xb07a4a,hair:0x2b1600,outfit:0x00a6ff},{skin:0x6b3a1f,hair:0x1a0033,outfit:0xa100ff}];
-let floorMat,rimLight,dropPoints;
-function limb(r,len,mat){let m=new THREE.Mesh(new THREE.CylinderGeometry(r,r*.7,len,20),mat);
-[-len/2,len/2].forEach(y=>{let s=new THREE.Mesh(new THREE.SphereGeometry(r*.92,20,20),mat);s.position.y=y;m.add(s)});return m}
-function makeHuman(cfg,x,scale){
-let mat=new THREE.MeshStandardMaterial({color:cfg.skin,roughness:.58,metalness:.02});
-let hairMat=new THREE.MeshStandardMaterial({color:cfg.hair,roughness:.85});
-let outMat=new THREE.MeshStandardMaterial({color:cfg.outfit,roughness:.4,metalness:.15});
-let g=new THREE.Group(),p={};
-let hips=new THREE.Mesh(new THREE.SphereGeometry(.4,28,28),mat);
-hips.scale.set(1.12,.76,.8);hips.position.y=1.58;g.add(hips);
-let bottom=new THREE.Mesh(new THREE.CylinderGeometry(.44,.38,.34,24),outMat);
-bottom.scale.z=.82;bottom.position.y=1.56;g.add(bottom);
-let waist=new THREE.Mesh(new THREE.CylinderGeometry(.21,.31,.55,24),mat);waist.position.y=2.0;g.add(waist);
-let chest=new THREE.Mesh(new THREE.SphereGeometry(.4,28,28),mat);
-chest.scale.set(1.02,1,.74);chest.position.y=2.5;g.add(chest);
-let top=new THREE.Mesh(new THREE.CylinderGeometry(.42,.36,.34,24),outMat);
-top.scale.z=.78;top.position.y=2.46;g.add(top);
-[-1,1].forEach(s=>{let strap=new THREE.Mesh(new THREE.BoxGeometry(.07,.34,.03),outMat);
-strap.position.set(.22*s,2.72,.27);strap.rotation.z=.18*s;g.add(strap)});
-let neck=limb(.09,.26,mat);neck.position.y=2.96;g.add(neck);
-let head=new THREE.Mesh(new THREE.SphereGeometry(.29,32,32),mat);
-head.scale.set(.84,1.12,.9);head.position.y=3.34;g.add(head);
-[-1,1].forEach(s=>{let eye=new THREE.Mesh(new THREE.SphereGeometry(.028,12,12),
-new THREE.MeshBasicMaterial({color:0xffffff}));eye.scale.set(1.3,.75,.6);
-eye.position.set(.095*s,3.4,.245);g.add(eye);
-let pupil=new THREE.Mesh(new THREE.SphereGeometry(.014,12,12),
-new THREE.MeshBasicMaterial({color:0x1a0b00}));pupil.position.set(.095*s,3.4,.27);g.add(pupil);
-let brow=new THREE.Mesh(new THREE.BoxGeometry(.1,.016,.02),hairMat);
-brow.position.set(.095*s,3.485,.25);brow.rotation.z=-.12*s;g.add(brow);
-let cheek=new THREE.Mesh(new THREE.SphereGeometry(.055,12,12),
-new THREE.MeshStandardMaterial({color:0x9a4a3a,roughness:.7,transparent:true,opacity:.45}));
-cheek.scale.set(1,.7,.35);cheek.position.set(.15*s,3.28,.21);g.add(cheek)});
-let nose=new THREE.Mesh(new THREE.SphereGeometry(.03,12,12),mat);
-nose.scale.set(.65,1.25,.65);nose.position.set(0,3.32,.26);g.add(nose);
-let lips=new THREE.Mesh(new THREE.SphereGeometry(.055,16,16),
-new THREE.MeshStandardMaterial({color:0x8f2f42,roughness:.45}));
-lips.scale.set(1.3,.42,.45);lips.position.set(0,3.2,.245);g.add(lips);
-let hair=new THREE.Mesh(new THREE.SphereGeometry(.315,32,32),hairMat);
-hair.scale.set(.94,1.16,.96);hair.position.set(0,3.44,-.09);g.add(hair);
-let hairBack=new THREE.Mesh(new THREE.CylinderGeometry(.26,.19,1.05,20),hairMat);
-hairBack.position.set(0,2.84,-.23);g.add(hairBack);
-p.arms=[];p.legs=[];
-[-1,1].forEach(s=>{let arm=new THREE.Group();arm.position.set(.45*s,2.7,0);
-let up=limb(.11,.62,mat);up.position.y=-.31;arm.add(up);
-let fore=new THREE.Group();fore.position.y=-.62;let fo=limb(.085,.58,mat);fo.position.y=-.29;fore.add(fo);arm.add(fore);
-arm.rotation.z=.24*s;g.add(arm);p.arms.push({arm,fore});
-let leg=new THREE.Group();leg.position.set(.21*s,1.45,0);
-let th=limb(.17,.74,mat);th.position.y=-.37;leg.add(th);
-let shin=new THREE.Group();shin.position.y=-.74;let sh=limb(.11,.7,mat);sh.position.y=-.35;shin.add(sh);leg.add(shin);
-g.add(leg);p.legs.push({leg,shin})});
-p.hips=hips;p.chest=chest;p.head=head;
-g.position.set(x,-1.78,0);g.scale.setScalar(scale);scene.add(g);
-return{g,p,phase:Math.random()*6}}
-function buildScene(tags){humans.forEach(h=>scene.remove(h.g));humans=[];
-let count=tags.includes('group')?3:1,xs=count==3?[-1.15,0,1.15]:[0];
-xs.forEach((x,i)=>humans.push(makeHuman(chars[(charMode+i)%chars.length],x,count==3?.82:1)));
+let scene,camera,renderer,mixers=[],models=[],playing=true,raf,clock,camMode=0,animMode=0,curTags='';
+let floorMat,rimLight,dropPoints,modelCache=null,clips=[];
+const MODEL_URL='https://threejs.org/examples/models/gltf/Michelle.glb';
+function init3D(){if(renderer)return;scene=new THREE.Scene();
+camera=new THREE.PerspectiveCamera(40,1,.1,100);
+renderer=new THREE.WebGLRenderer({canvas:pCanvas,antialias:true,alpha:true});
+renderer.outputEncoding=THREE.sRGBEncoding;clock=new THREE.Clock();
+scene.add(new THREE.HemisphereLight(0xffffff,0x221133,1.1));
+let key=new THREE.DirectionalLight(0xfff1d6,1.4);key.position.set(3,6,4);scene.add(key);
+rimLight=new THREE.PointLight(0xff2e88,1.6,15);rimLight.position.set(-3,3,-2);scene.add(rimLight);
+floorMat=new THREE.MeshStandardMaterial({color:0x1a0b2e,roughness:.25,metalness:.3});
+let floor=new THREE.Mesh(new THREE.CircleGeometry(3.2,48),floorMat);
+floor.rotation.x=-Math.PI/2;scene.add(floor);
+let geo=new THREE.BufferGeometry(),pts=[];
+for(let i=0;i<400;i++)pts.push((Math.random()-.5)*6,Math.random()*4,(Math.random()-.5)*3);
+geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+dropPoints=new THREE.Points(geo,new THREE.PointsMaterial({color:0xbfeaff,size:.03,transparent:true,opacity:.85}));
+scene.add(dropPoints)}
+function cloneModel(src){
+let clone=src.clone(true);
+let skinned={};src.traverse(n=>{if(n.isSkinnedMesh)skinned[n.name]=n});
+clone.traverse(n=>{if(n.isSkinnedMesh){
+let bones=[];skinned[n.name].skeleton.bones.forEach(b=>{
+let cb=clone.getObjectByName(b.name);if(cb)bones.push(cb)});
+n.bind(new THREE.Skeleton(bones,skinned[n.name].skeleton.boneInverses),n.matrixWorld)}});
+return clone}
+function buildScene(tags){
+models.forEach(m=>scene.remove(m));models=[];mixers=[];
 floorMat.color.set(tags.includes('pool')||tags.includes('wet')?0x003b5c:
 tags.includes('suite')?0x3a2408:0x1a0b2e);
-rimLight.color.set(tags.includes('wet')?0x00a6ff:tags.includes('trans')?0xff2e88:0xa100ff);
+rimLight.color.set(tags.includes('wet')?0x00a6ff:0xff2e88);
 dropPoints.visible=tags.includes('wet')||tags.includes('pool')||tags.includes('shower');
-pBadge.textContent=(count==3?'3 HUMANOIDS • GROUP':'3D HUMANOID')+' • '+
-(tags.includes('pool')?'POOL SCENE':tags.includes('suite')?'LUXURY SUITE':
-tags.includes('shower')?'SHOWER SCENE':tags.includes('closeup')?'CLOSE-UP':'LIVE');
-if(tags.includes('closeup'))camMode=2}
-function init3D(){if(renderer)return;scene=new THREE.Scene();
-camera=new THREE.PerspectiveCamera(42,1,.1,100);
-renderer=new THREE.WebGLRenderer({canvas:pCanvas,antialias:true,alpha:true});
-scene.add(new THREE.AmbientLight(0xffffff,.65));
-let key=new THREE.DirectionalLight(0xfff1d6,1.25);key.position.set(3,5,4);scene.add(key);
-rimLight=new THREE.PointLight(0xff2e88,1.8,12);rimLight.position.set(-3,2,-2);scene.add(rimLight);
-floorMat=new THREE.MeshStandardMaterial({color:0x1a0b2e,roughness:.2,metalness:.35});
-let floor=new THREE.Mesh(new THREE.CircleGeometry(2.6,40),floorMat);
-floor.rotation.x=-Math.PI/2;floor.position.y=-1.8;scene.add(floor);
-let geo=new THREE.BufferGeometry(),pts=[];
-for(let i=0;i<350;i++)pts.push((Math.random()-.5)*5,Math.random()*4-1.5,(Math.random()-.5)*2);
-geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
-dropPoints=new THREE.Points(geo,new THREE.PointsMaterial({color:0xbfeaff,size:.035,transparent:true,opacity:.8}));
-scene.add(dropPoints)}
+let count=tags.includes('group')?3:1;
+pBadge.textContent='LOADING REAL HUMAN MODEL...';
+function place(){let xs=count==3?[-1.05,0,1.05]:[0];
+xs.forEach((x,i)=>{let m=i==0?modelCache:cloneModel(modelCache);
+m.position.set(x,0,i==1?-.25:0);m.rotation.y=i==0?.25:i==2?-.25:0;
+m.scale.setScalar(count==3?.92:1);scene.add(m);models.push(m);
+let mixer=new THREE.AnimationMixer(m);mixers.push(mixer);
+if(clips.length){let a=mixer.clipAction(clips[animMode%clips.length]);
+a.time=i*.7;a.play()}});
+pBadge.textContent=(count==3?'3 REAL HUMANS • GROUP':'REAL 3D HUMAN')+' • '+
+(tags.includes('pool')?'POOL':tags.includes('suite')?'SUITE':'LIVE')}
+if(modelCache){place();return}
+new THREE.GLTFLoader().load(MODEL_URL,gltf=>{
+modelCache=gltf.scene;clips=gltf.animations||[];
+modelCache.traverse(n=>{if(n.isMesh){n.castShadow=true;n.frustumCulled=false}});
+place()},xhr=>{if(xhr.total)pBadge.textContent='LOADING HUMAN '+Math.round(xhr.loaded/xhr.total*100)+'%'},
+err=>{pBadge.textContent='MODEL LOAD FAILED - CHECK INTERNET';console.error(err)})}
 function resize3D(){renderer.setSize(pStage.clientWidth,pStage.clientHeight,false);
 camera.aspect=pStage.clientWidth/pStage.clientHeight;camera.updateProjectionMatrix()}
-function animate(ts){if(!player.classList.contains('open'))return;raf=requestAnimationFrame(animate);
-let t=ts/1000;
-if(playing){t0+=.016;humans.forEach(h=>{let tt=t+h.phase;
-h.g.rotation.y=Math.sin(tt*.45)*.5;h.g.position.y=-1.78+Math.sin(tt*2)*.04;
-h.p.hips.rotation.z=Math.sin(tt*2)*.08;h.p.chest.rotation.z=Math.sin(tt*2+1)*.05;
-h.p.head.rotation.z=Math.sin(tt*.8)*.09;h.p.head.rotation.y=Math.sin(tt*.6)*.25;
-h.p.arms.forEach((a,i)=>{a.arm.rotation.x=Math.sin(tt*2+i*3.14)*.42;
-a.fore.rotation.x=-.5+Math.sin(tt*2.4+i)*.32});
-h.p.legs.forEach((l,i)=>{l.leg.rotation.x=Math.sin(tt*2+i*3.14)*.2;
-l.shin.rotation.x=.16+Math.max(0,Math.sin(tt*2+i*3.14))*.28})});
-if(dropPoints.visible)dropPoints.position.y=-((t*.7)%1.2);
-pFill.style.width=((t0%30)/30*100)+'%'}
-let c=[[0,.4,6.4],[2.6,.7,5],[0,1.45,3.6],[-2.6,.2,5]][camMode];
-camera.position.set(c[0],c[1],c[2]);camera.lookAt(0,.35,0);renderer.render(scene,camera)}
+function animate(){if(!player.classList.contains('open'))return;raf=requestAnimationFrame(animate);
+let dt=clock.getDelta(),t=clock.elapsedTime;
+if(playing){mixers.forEach(m=>m.update(dt));
+models.forEach((m,i)=>{m.rotation.y+=Math.sin(t*.5+i)*.0015});
+if(dropPoints.visible)dropPoints.position.y=-((t*.7)%1.4);
+pFill.style.width=((t%30)/30*100)+'%'}
+let c=[[0,1.45,4.6],[2.4,1.6,3.6],[0,1.65,2.2],[-2.4,1.3,3.6]][camMode];
+camera.position.set(c[0],c[1],c[2]);camera.lookAt(0,1.05,0);renderer.render(scene,camera)}
 function openPlayer(title,meta,tags){curTags=tags;pTitle.textContent=title;
-pMeta.textContent=meta+' • 18+ Synthetic 3D';player.classList.add('open');
+pMeta.textContent=meta+' • Real rigged GLB human';player.classList.add('open');
 document.body.style.overflow='hidden';init3D();buildScene(tags);resize3D();
-playing=true;playBtn.textContent='⏸ PAUSE';cancelAnimationFrame(raf);raf=requestAnimationFrame(animate)}
+playing=true;playBtn.textContent='⏸ PAUSE';cancelAnimationFrame(raf);animate()}
 function closePlayer(){player.classList.remove('open');document.body.style.overflow='';cancelAnimationFrame(raf)}
 function togglePlay(){playing=!playing;playBtn.textContent=playing?'⏸ PAUSE':'▶ PLAY'}
-function cycleChar(){charMode=(charMode+1)%chars.length;buildScene(curTags)}
+function cycleAnim(){animMode++;buildScene(curTags)}
 function openReader(title,meta){rTitle.textContent=title;reader.classList.add('open');
 rBody.innerHTML=`<p class="tag">${meta} • FREE CHAPTER 1</p><h2>${title}</h2>
 <p><b>Chapters:</b> 1 Free • 2-6 Locked • Interactive VIP</p>
 <div class="rPanel" style="background:linear-gradient(160deg,#2b1600,#8a4b16,#ff2e88)">${arts[0]}<div class="big">PANEL 1</div></div>
 <p>The suite lights dimmed. She stepped into the scene knowing the night belonged to her.</p>
 <div class="rPanel" style="background:linear-gradient(135deg,#003b5c,#00a6ff)"><div class="drops"></div>${arts[2]}<div class="big">PANEL 2</div></div>
-<p>Chapter 2 unlocks with READ $4.99. Download and custom ending in VIP.</p>
+<p>Chapter 2 unlocks with READ $4.99.</p>
 <button class="btn" onclick="alert('Payment connects Stage 4')">UNLOCK FULL STORY</button>`}
 document.addEventListener('click',e=>{let c=e.target.closest('.card.item');if(!c)return;
 if(c.dataset.tags.includes('magazine'))openReader(c.dataset.title,c.dataset.meta);
